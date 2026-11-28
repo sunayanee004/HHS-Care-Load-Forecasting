@@ -1,0 +1,2 @@
+# Executive summary
+The historical prototype compares seven models on 720 reported dates (2023–2025). SARIMA care-load MAE is 38.82 children; moving-average discharge MAE is 3.28. Use the dashboard to explore 7–30 day forecasts, empirical uncertainty and illustrative thresholds. Obtain current data and verified capacity, validate on independent periods and retain human oversight before using results for staffing or placement. No official capacity probability or current operational forecast is provided.
